@@ -1,0 +1,2730 @@
+{
+  "metadata": {
+    "category": "hep-th",
+    "start_date": "2026-01-01",
+    "end_date": "2026-01-31",
+    "keywords": [
+      "AI",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "DeepMind",
+      "Gemini",
+      "Claude",
+      "Opus",
+      "Reinforcement Learning",
+      "Large Language Model",
+      "LLM",
+      "LLMs",
+      "Transformer",
+      "Neural Network",
+      "Deep Learning",
+      "Generative AI",
+      "Foundation Model",
+      "Diffusion Model",
+      "Language Model",
+      "ChatGPT",
+      "GPT",
+      "RLHF",
+      "AI agent",
+      "Mathlib",
+      "PhysLib",
+      "Lean 4",
+      "Lean theorem prover",
+      "Lean prover",
+      "proof assistant",
+      "theorem prover",
+      "interactive theorem proving",
+      "Coq",
+      "Isabelle/HOL",
+      "Agda"
+    ],
+    "created_at": "2026-06-18T14:22:17.465163+00:00",
+    "updated_at": "2026-06-18T16:15:53.543564+00:00",
+    "source": "arXiv API metadata plus arXiv PDF full-text extraction",
+    "scanned_paper_dates": {
+      "2601.00162v1": "2026-01-01",
+      "2601.00164v1": "2026-01-01",
+      "2601.00256v1": "2026-01-01",
+      "2601.00297v1": "2026-01-01",
+      "2601.00336v1": "2026-01-01",
+      "2601.00405v2": "2026-01-01",
+      "2601.00406v1": "2026-01-01",
+      "2601.00442v1": "2026-01-01",
+      "2601.00443v1": "2026-01-01",
+      "2601.00453v1": "2026-01-01",
+      "2601.00565v1": "2026-01-02",
+      "2601.00605v1": "2026-01-02",
+      "2601.00650v2": "2026-01-02",
+      "2601.00662v3": "2026-01-02",
+      "2601.04229v1": "2026-01-02",
+      "2601.00688v1": "2026-01-02",
+      "2601.00704v2": "2026-01-02",
+      "2601.00713v1": "2026-01-02",
+      "2601.00751v4": "2026-01-02",
+      "2601.00790v2": "2026-01-02",
+      "2601.00952v2": "2026-01-02",
+      "2601.00954v2": "2026-01-02",
+      "2601.00980v4": "2026-01-02",
+      "2601.00992v2": "2026-01-02",
+      "2601.01043v1": "2026-01-03",
+      "2601.02416v2": "2026-01-03",
+      "2601.01191v2": "2026-01-03",
+      "2601.01275v1": "2026-01-03",
+      "2601.01414v2": "2026-01-04",
+      "2601.02425v1": "2026-01-04",
+      "2601.01464v1": "2026-01-04",
+      "2601.01478v2": "2026-01-04",
+      "2601.01504v1": "2026-01-04",
+      "2601.01506v3": "2026-01-04",
+      "2601.01518v1": "2026-01-04",
+      "2601.01523v4": "2026-01-04",
+      "2601.02426v1": "2026-01-04",
+      "2601.01548v2": "2026-01-04",
+      "2601.01587v4": "2026-01-04",
+      "2601.01600v1": "2026-01-04",
+      "2601.01612v2": "2026-01-04",
+      "2601.01656v2": "2026-01-04",
+      "2601.01666v2": "2026-01-04",
+      "2601.03292v1": "2026-01-05",
+      "2601.01779v1": "2026-01-05",
+      "2601.01849v1": "2026-01-05",
+      "2601.01851v2": "2026-01-05",
+      "2601.01879v1": "2026-01-05",
+      "2601.01928v1": "2026-01-05",
+      "2601.01938v1": "2026-01-05",
+      "2601.01960v1": "2026-01-05",
+      "2601.01961v1": "2026-01-05",
+      "2601.01967v2": "2026-01-05",
+      "2601.02014v1": "2026-01-05",
+      "2601.02056v2": "2026-01-05",
+      "2601.02058v1": "2026-01-05",
+      "2601.02083v1": "2026-01-05",
+      "2601.02131v1": "2026-01-05",
+      "2601.02140v1": "2026-01-05",
+      "2601.02176v2": "2026-01-05",
+      "2601.02234v1": "2026-01-05",
+      "2601.02261v1": "2026-01-05",
+      "2601.02293v2": "2026-01-05",
+      "2601.02452v3": "2026-01-05",
+      "2601.02331v2": "2026-01-05",
+      "2601.02352v1": "2026-01-05",
+      "2601.02354v1": "2026-01-05",
+      "2601.02458v3": "2026-01-05",
+      "2601.02459v2": "2026-01-05",
+      "2601.02472v2": "2026-01-05",
+      "2601.02468v2": "2026-01-05",
+      "2601.02478v1": "2026-01-05",
+      "2601.02484v1": "2026-01-05",
+      "2601.02490v1": "2026-01-05",
+      "2601.02491v1": "2026-01-05",
+      "2601.02507v1": "2026-01-05",
+      "2601.02567v1": "2026-01-05",
+      "2601.02625v1": "2026-01-06",
+      "2601.02626v2": "2026-01-06",
+      "2601.02681v2": "2026-01-06",
+      "2601.02692v1": "2026-01-06",
+      "2601.02717v3": "2026-01-06",
+      "2601.02719v1": "2026-01-06",
+      "2601.02755v1": "2026-01-06",
+      "2601.02877v2": "2026-01-06",
+      "2601.02953v3": "2026-01-06",
+      "2601.02961v1": "2026-01-06",
+      "2601.02982v1": "2026-01-06",
+      "2601.03028v1": "2026-01-06",
+      "2601.03076v1": "2026-01-06",
+      "2601.03077v1": "2026-01-06",
+      "2601.03081v1": "2026-01-06",
+      "2601.03150v1": "2026-01-06",
+      "2601.03231v1": "2026-01-06",
+      "2601.03336v1": "2026-01-06",
+      "2601.03342v3": "2026-01-06",
+      "2601.03351v2": "2026-01-06",
+      "2601.03353v1": "2026-01-06",
+      "2601.03356v1": "2026-01-06",
+      "2601.03361v3": "2026-01-06",
+      "2601.03567v5": "2026-01-07",
+      "2601.03631v1": "2026-01-07",
+      "2601.03651v2": "2026-01-07",
+      "2601.03710v1": "2026-01-07",
+      "2601.03722v2": "2026-01-07",
+      "2601.03732v2": "2026-01-07",
+      "2601.03738v1": "2026-01-07",
+      "2601.03751v5": "2026-01-07",
+      "2601.03843v1": "2026-01-07",
+      "2601.03879v2": "2026-01-07",
+      "2601.03936v2": "2026-01-07",
+      "2601.04037v2": "2026-01-07",
+      "2601.04077v1": "2026-01-07",
+      "2601.04114v1": "2026-01-07",
+      "2601.04115v1": "2026-01-07",
+      "2601.04147v2": "2026-01-07",
+      "2601.04162v3": "2026-01-07",
+      "2601.04310v3": "2026-01-07",
+      "2601.04307v1": "2026-01-07",
+      "2601.04304v2": "2026-01-07",
+      "2601.04312v2": "2026-01-07",
+      "2601.04316v2": "2026-01-07",
+      "2601.04318v1": "2026-01-07",
+      "2601.04321v1": "2026-01-07",
+      "2601.04329v1": "2026-01-07",
+      "2601.04330v1": "2026-01-07",
+      "2601.04333v3": "2026-01-07",
+      "2601.04414v1": "2026-01-07",
+      "2601.04529v1": "2026-01-08",
+      "2601.05294v1": "2026-01-08",
+      "2601.04623v2": "2026-01-08",
+      "2601.04624v1": "2026-01-08",
+      "2601.04642v1": "2026-01-08",
+      "2601.04647v3": "2026-01-08",
+      "2601.04691v2": "2026-01-08",
+      "2601.04910v1": "2026-01-08",
+      "2601.04995v1": "2026-01-08",
+      "2601.05037v1": "2026-01-08",
+      "2601.05069v2": "2026-01-08",
+      "2601.05129v1": "2026-01-08",
+      "2601.05186v1": "2026-01-08",
+      "2601.05305v1": "2026-01-08",
+      "2601.05204v1": "2026-01-08",
+      "2601.05216v1": "2026-01-08",
+      "2601.05218v3": "2026-01-08",
+      "2601.05240v1": "2026-01-08",
+      "2601.05311v2": "2026-01-08",
+      "2601.05309v2": "2026-01-08",
+      "2601.05312v3": "2026-01-08",
+      "2601.05515v1": "2026-01-09",
+      "2601.05620v3": "2026-01-09",
+      "2601.05628v1": "2026-01-09",
+      "2601.05687v1": "2026-01-09",
+      "2601.05744v1": "2026-01-09",
+      "2601.05793v1": "2026-01-09",
+      "2601.05840v1": "2026-01-09",
+      "2601.05902v1": "2026-01-09",
+      "2601.05931v1": "2026-01-09",
+      "2601.05951v2": "2026-01-09",
+      "2601.06247v1": "2026-01-09",
+      "2601.06249v1": "2026-01-09",
+      "2601.06346v2": "2026-01-09",
+      "2601.06555v1": "2026-01-10",
+      "2601.07865v1": "2026-01-10",
+      "2601.06661v2": "2026-01-10",
+      "2601.06694v2": "2026-01-10",
+      "2601.06697v2": "2026-01-10",
+      "2601.06720v2": "2026-01-10",
+      "2601.06736v1": "2026-01-11",
+      "2601.06788v1": "2026-01-11",
+      "2601.06821v2": "2026-01-11",
+      "2601.06826v2": "2026-01-11",
+      "2601.06864v2": "2026-01-11",
+      "2601.06908v1": "2026-01-11",
+      "2601.06923v2": "2026-01-11",
+      "2601.06933v1": "2026-01-11",
+      "2601.06946v1": "2026-01-11",
+      "2601.07879v2": "2026-01-11",
+      "2601.07007v1": "2026-01-11",
+      "2601.07032v1": "2026-01-11",
+      "2601.07102v1": "2026-01-12",
+      "2601.07883v3": "2026-01-12",
+      "2601.07350v1": "2026-01-12",
+      "2601.07361v1": "2026-01-12",
+      "2601.07382v1": "2026-01-12",
+      "2601.07420v1": "2026-01-12",
+      "2601.07437v1": "2026-01-12",
+      "2601.07509v3": "2026-01-12",
+      "2601.07596v2": "2026-01-12",
+      "2601.07598v1": "2026-01-12",
+      "2601.07607v2": "2026-01-12",
+      "2601.07662v1": "2026-01-12",
+      "2601.07769v2": "2026-01-12",
+      "2601.07789v2": "2026-01-12",
+      "2601.07829v1": "2026-01-12",
+      "2601.07836v1": "2026-01-12",
+      "2601.07906v2": "2026-01-12",
+      "2601.07911v1": "2026-01-12",
+      "2601.07910v1": "2026-01-12",
+      "2601.07915v1": "2026-01-12",
+      "2601.07921v1": "2026-01-12",
+      "2601.07923v1": "2026-01-12",
+      "2601.07927v3": "2026-01-12",
+      "2601.07949v1": "2026-01-12",
+      "2601.07960v2": "2026-01-12",
+      "2601.07996v1": "2026-01-12",
+      "2601.08031v1": "2026-01-12",
+      "2601.08081v2": "2026-01-12",
+      "2601.08222v4": "2026-01-13",
+      "2601.08252v3": "2026-01-13",
+      "2601.08886v1": "2026-01-13",
+      "2601.08269v2": "2026-01-13",
+      "2601.08322v1": "2026-01-13",
+      "2601.08443v1": "2026-01-13",
+      "2601.08501v2": "2026-01-13",
+      "2601.08543v1": "2026-01-13",
+      "2601.08895v1": "2026-01-13",
+      "2601.08615v2": "2026-01-13",
+      "2601.08616v1": "2026-01-13",
+      "2601.08628v2": "2026-01-13",
+      "2601.08664v2": "2026-01-13",
+      "2601.08675v2": "2026-01-13",
+      "2601.08686v2": "2026-01-13",
+      "2601.08723v1": "2026-01-13",
+      "2601.08735v2": "2026-01-13",
+      "2601.08737v1": "2026-01-13",
+      "2601.08756v2": "2026-01-13",
+      "2601.08809v3": "2026-01-13",
+      "2601.08821v1": "2026-01-13",
+      "2601.08825v2": "2026-01-13",
+      "2601.08902v2": "2026-01-13",
+      "2601.08905v2": "2026-01-13",
+      "2601.08908v1": "2026-01-13",
+      "2601.08909v3": "2026-01-13",
+      "2601.08917v1": "2026-01-13",
+      "2601.08973v1": "2026-01-13",
+      "2601.09013v2": "2026-01-13",
+      "2601.09067v1": "2026-01-14",
+      "2601.09091v2": "2026-01-14",
+      "2601.09256v1": "2026-01-14",
+      "2601.09271v1": "2026-01-14",
+      "2601.09290v1": "2026-01-14",
+      "2601.09309v1": "2026-01-14",
+      "2601.14288v2": "2026-01-14",
+      "2601.09397v3": "2026-01-14",
+      "2601.09436v1": "2026-01-14",
+      "2601.09534v1": "2026-01-14",
+      "2601.09535v1": "2026-01-14",
+      "2601.09542v2": "2026-01-14",
+      "2601.09558v2": "2026-01-14",
+      "2601.09607v2": "2026-01-14",
+      "2601.09611v1": "2026-01-14",
+      "2601.09621v3": "2026-01-14",
+      "2601.09707v2": "2026-01-14",
+      "2601.09781v1": "2026-01-14",
+      "2601.09785v2": "2026-01-14",
+      "2601.09787v2": "2026-01-14",
+      "2601.09792v1": "2026-01-14",
+      "2601.09801v2": "2026-01-14",
+      "2601.09803v2": "2026-01-14",
+      "2601.09815v1": "2026-01-14",
+      "2601.09834v1": "2026-01-14",
+      "2601.09847v1": "2026-01-14",
+      "2601.09850v1": "2026-01-14",
+      "2601.09932v1": "2026-01-14",
+      "2601.09935v2": "2026-01-14",
+      "2601.09975v1": "2026-01-15",
+      "2601.09987v1": "2026-01-15",
+      "2601.09989v2": "2026-01-15",
+      "2601.10065v1": "2026-01-15",
+      "2601.10145v1": "2026-01-15",
+      "2601.10213v1": "2026-01-15",
+      "2601.10288v1": "2026-01-15",
+      "2601.10302v2": "2026-01-15",
+      "2601.10303v2": "2026-01-15",
+      "2601.10316v1": "2026-01-15",
+      "2601.10350v1": "2026-01-15",
+      "2601.10354v1": "2026-01-15",
+      "2601.10469v1": "2026-01-15",
+      "2601.10499v1": "2026-01-15",
+      "2601.10500v2": "2026-01-15",
+      "2601.10593v1": "2026-01-15"
+    },
+    "daily_total_papers": {
+      "2026-01-01": 10,
+      "2026-01-02": 14,
+      "2026-01-03": 4,
+      "2026-01-04": 15,
+      "2026-01-05": 34,
+      "2026-01-06": 23,
+      "2026-01-07": 28,
+      "2026-01-08": 21,
+      "2026-01-09": 13,
+      "2026-01-10": 6,
+      "2026-01-11": 12,
+      "2026-01-12": 28,
+      "2026-01-13": 29,
+      "2026-01-14": 29,
+      "2026-01-15": 16
+    }
+  },
+  "papers": [
+    {
+      "arxiv_id": "2601.00405v2",
+      "title": "The Maximal Entanglement Limit in Statistical and High Energy Physics",
+      "authors": [
+        "Dmitri E. Kharzeev"
+      ],
+      "submitted": "2026-01-01",
+      "updated": "2026-04-18",
+      "url": "http://arxiv.org/abs/2601.00405v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.00405v2",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 57,
+          "section_guess": null,
+          "context": "...In quantum infor- mation science, excessive entanglement to the environment is closely tied to qubit decoherence and information loss, while insufficient entanglement among qubits limits computational power. In quantum Machine Learning, rapid convergence to MEL under generic circuits provides a natural expla- nation for the “barren plateau problem” [127], where gradients vanish due to concentration of measure. In strong–field and laser–matter interact...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 58.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.00790v2",
+      "title": "Dark Dimension Right-handed Neutrinos Confronted with Long-Baseline Oscillation Experiments",
+      "authors": [
+        "Ai-Yu Bai",
+        "Auttakit Chatrabhuti",
+        "Yin-Yuan Huang",
+        "Hiroshi Isono",
+        "Jian Tang"
+      ],
+      "submitted": "2026-01-02",
+      "updated": "2026-06-08",
+      "url": "http://arxiv.org/abs/2601.00790v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.00790v2",
+      "matched_keywords": [
+        "Neural Network"
+      ],
+      "matches": [
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 15,
+          "section_guess": null,
+          "context": "...t the NOvA far detector between 2014 and 2024 [42]. These data are reported in nine samples: charged-current (CC) sub-samples forν µ and ¯νµ; CC sub-samples forν e and ¯νe further divided by high/low event convolutional neural network (CNN) scores;ν e samples with low enegry, and peripheral sub-samples. 3.3 Likelihood analysis In this subsection we present the methodology of the likelihood analysis withχ 2 in this study. We take the pull method [43–4...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 23.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.01779v1",
+      "title": "Machine learning modularity",
+      "authors": [
+        "Yi Fan",
+        "Vishnu Jejjala",
+        "Yang Lei"
+      ],
+      "submitted": "2026-01-05",
+      "updated": "2026-01-05",
+      "url": "http://arxiv.org/abs/2601.01779v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.01779v1",
+      "matched_keywords": [
+        "AI",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Generative AI",
+        "Google",
+        "Machine Learning",
+        "Neural Network",
+        "Transformer"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...Study, Soochow University, 333 Ganjiang Road, Suzhou 215006, P.R. China †Mandelstam Institute for Theoretical Physics, School of Physics and NITheCS, University of the Witwatersrand, Johannesburg 2050, South Africa ‡NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) and Department of Physics, Northeastern University, Boston, MA 02115, USA E-mail:yfan1107@stu.suda.edu.cn,v.jejjala@wits.ac.za, leiyang@suda.edu...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...iversity, 333 Ganjiang Road, Suzhou 215006, P.R. China †Mandelstam Institute for Theoretical Physics, School of Physics and NITheCS, University of the Witwatersrand, Johannesburg 2050, South Africa ‡NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) and Department of Physics, Northeastern University, Boston, MA 02115, USA E-mail:yfan1107@stu.suda.edu.cn,v.jejjala@wits.ac.za, leiyang@suda.edu.cn Abstract:Based on a transformer ba...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "Machine learning modularity Yi Fan ⋆,⋄, Vishnu Jejjala †,‡,⋆,⋄, Yang Lei ⋆,⋄ ⋆School of Physical Science and Technology, Soochow University, 333 Ganjiang Road, Suzhou 215006, P.R. China ⋄Institute for Advanced Study, Soochow University,...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract:Based on a transformer based sequence-to-sequence architecture combined",
+          "context": "...5, USA E-mail:yfan1107@stu.suda.edu.cn,v.jejjala@wits.ac.za, leiyang@suda.edu.cn Abstract:Based on a transformer based sequence-to-sequence architecture combined with a dynamic batching algorithm, this work introduces a machine learning framework for automatically simplifying complex expressions involving multiple elliptic Gamma functions, including theq-θfunction and the elliptic Gamma function. The model learns to apply algebraic identities, particul...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract:Based on a transformer based sequence-to-sequence architecture combined",
+          "context": "...depths. This demonstrates that the model has internalized the underlying algebraic rules of modular transformations rather than merely memorizing training patterns. Our work presents the first successful application of machine learning to perform symbolic simplification using modular identities, offering a new automated tool for computations with special functions in quantum field theory and the string theory. * The authors are ordered alphabetically...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract:Based on a",
+          "context": "...l Intelligence and Fundamental Interactions (IAIFI) and Department of Physics, Northeastern University, Boston, MA 02115, USA E-mail:yfan1107@stu.suda.edu.cn,v.jejjala@wits.ac.za, leiyang@suda.edu.cn Abstract:Based on a transformer based sequence-to-sequence architecture combined with a dynamic batching algorithm, this work introduces a machine learning framework for automatically simplifying complex expressions involving multiple elliptic Gamma f...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 4,
+          "section_guess": "1. In contrast, the partition function of a two-dimensional CFTs with holomorphic and",
+          "context": "...thm functions and simplify expressions involving them with high accuracy [50]. This machine learning technique also simplifies ex- pressions including integration by parts [51] or solves differential equations [50]. The transformer architecture has also been applied to study scattering amplitudes in four- dimensionalN= 4 super-Yang–Mills theory [52, 53]. Sinceq-θfunctions are built fromq-Pochhammer symbols — theq-analogues of polylogarithms — it i...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Google",
+          "keyword_category": "ai_ml",
+          "page": 14,
+          "section_guess": null,
+          "context": "...tification of the matrix is indicated by an accurate correspondence between the image and the original point. The training algorithm we employ is outlined in Algorithm 1. We implemented the model in Python, adopting the Google T5-small architec- ture [81] as the backbone. Our implementation is based on the Hugging Facetransformers – 13 –",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Google is ambiguous outside explicit AI context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 29,
+          "section_guess": null,
+          "context": "...tional Research Foundation (NRF), grant 78554. V.J. is grateful to the “50 years of the black hole information paradox” program at the Simons Center for Geometry and Physics at Stony Brook University and the “Generative AI for high and low energy physics” program at the Kavli Institute for Theoretical Physics at the University of California, Santa Barbara, the latter of which was supported in part by grant NSF PHY-2309135, for their hospi...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Generative AI",
+          "keyword_category": "ai_ml",
+          "page": 29,
+          "section_guess": null,
+          "context": "...and the National Research Foundation (NRF), grant 78554. V.J. is grateful to the “50 years of the black hole information paradox” program at the Simons Center for Geometry and Physics at Stony Brook University and the “Generative AI for high and low energy physics” program at the Kavli Institute for Theoretical Physics at the University of California, Santa Barbara, the latter of which was supported in part by grant NSF PHY-2309135, for their hospi...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 31,
+          "section_guess": null,
+          "context": "...40] K. Hashimoto, S. Sugishita, A. Tanaka and A. Tomiya,Deep Learning and Holographic QCD,Phys. Rev. D98(2018) 106014, [1809.10536]. [41] H.-Y. Hu, S.-H. Li, L. Wang and Y.-Z. You,Machine Learning Holographic Mapping by Neural Network Renormalization Group,Phys. Rev. Res.2(2020) 023369, [1903.00804]. – 30 –",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 31,
+          "section_guess": null,
+          "context": "...EP08(2017) 038, [1706.07024]. [38] J. Carifio, J. Halverson, D. Krioukov and B. D. Nelson,Machine Learning in the String Landscape,JHEP09(2017) 157, [1707.00655]. [39] K. Hashimoto, S. Sugishita, A. Tanaka and A. Tomiya,Deep learning and the AdS/CFT correspondence,Phys. Rev. D98(2018) 046019, [1802.08313]. [40] K. Hashimoto, S. Sugishita, A. Tanaka and A. Tomiya,Deep Learning and Holographic QCD,Phys. Rev. D98(2018) 106014, [1809.10536]. [41] H.-Y....",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 31,
+          "section_guess": null,
+          "context": "...57, [1707.00655]. [39] K. Hashimoto, S. Sugishita, A. Tanaka and A. Tomiya,Deep learning and the AdS/CFT correspondence,Phys. Rev. D98(2018) 046019, [1802.08313]. [40] K. Hashimoto, S. Sugishita, A. Tanaka and A. Tomiya,Deep Learning and Holographic QCD,Phys. Rev. D98(2018) 106014, [1809.10536]. [41] H.-Y. Hu, S.-H. Li, L. Wang and Y.-Z. You,Machine Learning Holographic Mapping by Neural Network Renormalization Group,Phys. Rev. Res.2(2020) 023369, [...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 32,
+          "section_guess": null,
+          "context": ".... [47] V. Jejjala, S. Nampuri, D. Nxumalo, P. Roy and A. Swain,Machine learning automorphic forms for black holes,2505.05549. [48] H.-S. Jeong, H. Kim, K.-Y. Kim, G. Yun, H. Yu and K. Yun,AdS/Deep-Learning made easy II: neural network-based approaches to holography and inverse problems, 2511.22522. [49] A. Dersy, M. D. Schwartz and X. Zhang,Simplifying Polylogarithms with Machine Learning,Int. J. Data Sci. Math. Sci.1(2024) 135–179, [2206.04115]. [50...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 32,
+          "section_guess": null,
+          "context": "[42] K. Hashimoto,AdS/CFT correspondence as a deep Boltzmann machine,Phys. Rev. D 99(2019) 106017, [1903.04951]. [43] T. Akutagawa, K. Hashimoto and T. Sumimoto,Deep Learning and AdS/QCD,Phys. Rev. D102(2020) 026020, [2005.02636]. [44] M. Song, M. S. H. Oh, Y. Ahn and K.-Y. Kima,AdS/Deep-Learning made easy: simple examples,Chin. Phys. C45(2021) 073111, [2011.13726]. [45] V. Jejjala, S. Mondk...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 34,
+          "section_guess": null,
+          "context": ".... T. Jaynes,The well-posed problem,Foundations of Physics3(1973) 477–492. [81] C. Raffel, N. Shazeer, A. Roberts, K. Lee, S. Narang, M. Matena et al.,Exploring the limits of transfer learning with a unified text-to-text transformer,J. Mach. Learn. Res. 21(2019) 140:1–140:67. [82] T. Wolf, L. Debut, V. Sanh, J. Chaumond, C. Delangue, A. Moi et al.,Huggingface’s transformers: State-of-the-art natural language processing,1910.03771. [83] A. Paszke, S...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 34,
+          "section_guess": null,
+          "context": "...m Machine Learning, JHEP05(2021) 013, [2012.04656]. [75] M. R. Douglas, S. Lakshminarasimhan and Y. Qi,Numerical Calabi-Yau metrics from holomorphic networks,2012.04797. [76] V. Jejjala, D. K. Mayorga Pena and C. Mishra,Neural network approximations for Calabi-Yau metrics,JHEP08(2022) 105, [2012.15821]. [77] B. Shiffman and S. Zelditch,Distribution of zeros of random and quantum chaotic sections of positive line bundles,Commun. Math. Phys.200(1999) 6...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 29.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "needs_review",
+      "signal_category": "needs_review",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.02484v1",
+      "title": "Resummation of the C-Parameter Sudakov Shoulder Using Effective Field Theory",
+      "authors": [
+        "Matthew D. Schwartz"
+      ],
+      "submitted": "2026-01-05",
+      "updated": "2026-01-05",
+      "url": "http://arxiv.org/abs/2601.02484v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.02484v1",
+      "matched_keywords": [
+        "AI",
+        "Anthropic",
+        "Artificial Intelligence",
+        "Claude",
+        "Gemini",
+        "Google",
+        "GPT",
+        "OpenAI",
+        "Opus"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...sing Effective Field Theory Matthew D. Schwartz 1,2 1Department of Physics, Harvard University, Cambridge, MA 02138, USA 2Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) schwartz@g.harvard.edu AI Research Assistant: Claude Opus 4.5 (Anthropic) January 7, 2026 Abstract TheC-parameterdistributionine +e− annihilationexhibitsakinematicshoulderatC= 3/4, where three-parton final states reach their maximum and a fourth...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract",
+          "context": "...ike thrust and heavy jet mass, the C-parameter has no Sudakov–Landau pole, making momentum-space resummation straightforward. All calculations, numerical analysis, and manuscript preparation were performed by Claude, an AI assistant developed by Anthropic, working under physicist supervision. 1 arXiv:2601.02484v1 [hep-ph] 5 Jan 2026",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "Resummation of the C-Parameter Sudakov Shoulder Using Effective Field Theory Matthew D. Schwartz 1,2 1Department of Physics, Harvard University, Cambridge, MA 02138, USA 2Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) schwartz@g.harvard.edu AI Research Assistant: Claude Opus 4.5 (Anthropic) January 7, 2026 Abstract TheC-parameterdistributionine +e− annihilationexhibitsakinematicshoulderatC= 3/4, w...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...chwartz 1,2 1Department of Physics, Harvard University, Cambridge, MA 02138, USA 2Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) schwartz@g.harvard.edu AI Research Assistant: Claude Opus 4.5 (Anthropic) January 7, 2026 Abstract TheC-parameterdistributionine +e− annihilationexhibitsakinematicshoulderatC= 3/4, where three-parton final states reach their maximum and a fourth parton is required to exceed it. This boundary...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Anthropic appears in AI-company/model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract",
+          "context": "...ass, the C-parameter has no Sudakov–Landau pole, making momentum-space resummation straightforward. All calculations, numerical analysis, and manuscript preparation were performed by Claude, an AI assistant developed by Anthropic, working under physicist supervision. 1 arXiv:2601.02484v1 [hep-ph] 5 Jan 2026",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Anthropic appears in AI-company/model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Claude",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...eory Matthew D. Schwartz 1,2 1Department of Physics, Harvard University, Cambridge, MA 02138, USA 2Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) schwartz@g.harvard.edu AI Research Assistant: Claude Opus 4.5 (Anthropic) January 7, 2026 Abstract TheC-parameterdistributionine +e− annihilationexhibitsakinematicshoulderatC= 3/4, where three-parton final states reach their maximum and a fourth parton is required to exce...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Claude appears in AI model/company context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Claude",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Abstract",
+          "context": "...esults. Unlike thrust and heavy jet mass, the C-parameter has no Sudakov–Landau pole, making momentum-space resummation straightforward. All calculations, numerical analysis, and manuscript preparation were performed by Claude, an AI assistant developed by Anthropic, working under physicist supervision. 1 arXiv:2601.02484v1 [hep-ph] 5 Jan 2026",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Claude is ambiguous outside clear model or name context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Opus",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...tthew D. Schwartz 1,2 1Department of Physics, Harvard University, Cambridge, MA 02138, USA 2Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) schwartz@g.harvard.edu AI Research Assistant: Claude Opus 4.5 (Anthropic) January 7, 2026 Abstract TheC-parameterdistributionine +e− annihilationexhibitsakinematicshoulderatC= 3/4, where three-parton final states reach their maximum and a fourth parton is required to exceed it...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Opus appears in Anthropic/Claude model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...discussions. M.D.S. is sup- ported in part by the U.S. Department of Energy under grant DE-SC0013607. This work was supported in part by the National Science Foundation under Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Autho...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "....S. is sup- ported in part by the U.S. Department of Energy under grant DE-SC0013607. This work was supported in part by the National Science Foundation under Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and d...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "OpenAI",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...tion under Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research assistant develope...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research assistant developed by Anthropic, performed all calculations including the SCET factorization theorem derivation, one-loop soft and jet func- tion calculations, EVENT2 Monte Carlo simulations, numerical analysis, figure generation, and manuscript prepa...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Anthropic appears in AI-company/model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Google",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...he National Science Foundation under Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI r...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Google is ambiguous outside explicit AI context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Gemini",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...onal Science Foundation under Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Claude",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...ontributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research assistant developed by Anthropic, performed all calculations including the SCET factorization theorem derivation, one-loop soft and jet func- tion calculations, EVENT2 Monte Carlo simulations, n...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Claude appears in AI model/company context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Opus",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...tions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research assistant developed by Anthropic, performed all calculations including the SCET factorization theorem derivation, one-loop soft and jet func- tion calculations, EVENT2 Monte Carlo simulations, numeri...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Opus appears in Anthropic/Claude model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "GPT",
+          "keyword_category": "ai_ml",
+          "page": 33,
+          "section_guess": null,
+          "context": "...der Cooperative Agreement PHY- 2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions,https: //iaifi.org/). We also acknowledge helpful contributions from Google Gemini Pro 3.0 and OpenAI GPT-5.2 during the development of this work. Author Contributions M.D.S. conceived and directed the project, guided the AI assistants, and validated the cal- culations. Claude Opus 4.5, an AI research assistant developed by...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 44.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "GPT appears in language-model context."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "needs_review",
+      "signal_category": "needs_review",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.02681v2",
+      "title": "Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions",
+      "authors": [
+        "Shinichiro Akiyama",
+        "Raghav G. Jha",
+        "Jun Maeda",
+        "Yuya Tanizaki",
+        "Judah Unmuth-Yockey"
+      ],
+      "submitted": "2026-01-06",
+      "updated": "2026-04-03",
+      "url": "http://arxiv.org/abs/2601.02681v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.02681v2",
+      "matched_keywords": [
+        "AI"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 17,
+          "section_guess": null,
+          "context": "...e Research Program of Center for Computational Sciences, University of Tsukuba. S. A. acknowledges the support from JSPS KAKENHI Grant Numbers JP23K13096 and JP25H01510, the Center of Innovations for Sustainable Quantum AI (JST Grant Number JPMJPF2221), the Endowed Project for Quantum Software Research and Education, the University of Tokyo [88], and the Top Runners in Strategy of Transborder Advanced Researches (TRiSTAR) program conducte...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.03361v3",
+      "title": "All loop soft photon theorems and higher spin currents on the celestial sphere",
+      "authors": [
+        "Shamik Banerjee",
+        "Raju Mandal",
+        "Biswajit Sahoo"
+      ],
+      "submitted": "2026-01-06",
+      "updated": "2026-03-10",
+      "url": "http://arxiv.org/abs/2601.03361v3",
+      "pdf_url": "https://arxiv.org/pdf/2601.03361v3",
+      "matched_keywords": [
+        "ChatGPT"
+      ],
+      "matches": [
+        {
+          "keyword": "ChatGPT",
+          "keyword_category": "ai_ml",
+          "page": 21,
+          "section_guess": null,
+          "context": "...Sen for very helpful discussions. SB would also like to thank all the participants of the Pre-ISM Workshop in TIFR Mumbai, where this work was presented, for interesting questions and comments. We acknowledge the use of ChatGPT for providing general information and for assisting with exploratory checks to arrive at the projection operator (2.7). The work of SB is supported by the Swarnajayanti Fellowship (File No- SB/SJF/2021-22/14) of the Dep...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.03722v2",
+      "title": "Addicted to Flavour: 1976-2026",
+      "authors": [
+        "Andrzej J. Buras"
+      ],
+      "submitted": "2026-01-07",
+      "updated": "2026-02-02",
+      "url": "http://arxiv.org/abs/2601.03722v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.03722v2",
+      "matched_keywords": [
+        "AI",
+        "ChatGPT",
+        "Google",
+        "Machine Learning",
+        "Opus",
+        "Reinforcement Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Google",
+          "keyword_category": "ai_ml",
+          "page": 249,
+          "section_guess": null,
+          "context": "...show up at the HL-LHC as the first crack in the SU(2)×U(1) Standard Model. Even Glashow, with whom Paul wrote twelve papers, appears to share this view, as suggested by a video interview (search for “Keating Glashow” on Google), which I found very interesting. On my side, since I studied only theZ ′ sector of the 331 model (see Section 39), my hope is that aZ ′ will be discovered one day. In fact, from my perspective it would 248",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Google is ambiguous outside explicit AI context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Opus",
+          "keyword_category": "ai_ml",
+          "page": 251,
+          "section_guess": null,
+          "context": "...ived the Sakurai Prize in 2025. Overall, these two weeks were extremely enjoyable. But what eventually proved most important for me were the lecture notes, which had no page limit. By June 1998, I had written a 250-page opus, which became the most cited paper I have written alone, surpassing 1,000 citations in 2025 [102]. I had simply decided to write up my lectures at the University, which contained far more detail than the material presen...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Opus is ambiguous outside Anthropic/Claude model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Google",
+          "keyword_category": "ai_ml",
+          "page": 261,
+          "section_guess": null,
+          "context": "...rious islands. In this way, we were able to see animals that are rarely encountered outside the Gal´ apagos, in particular the Gal´ apagos tortoise, marine and land iguanas, and many others—the full list can be found on Google. Those four days on the ship were a new experience for me. I found the tours interesting, but otherwise, the routine—breakfasts, lunches, and dinners in the same restaurant—was rather monotonous. Eventually, we were bot...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Google is ambiguous outside explicit AI context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 271,
+          "section_guess": "6. Flavour-symmetric or modular flavor models with predictive patterns",
+          "context": "...FU violation, •neutrino-mixing-driven quark flavor anomalies, •predictive correlations betweeng−2,b→sµ +µ− and rare kaon modes. The mathematical side (modular forms, texture zeros, anomaly cancellation) is wide open. 7. Machine Learning for Flavour Amplitude Analysis Idea:ML tools to: •classify long-distance vs short-distance contributions, •emulate QCD uncertainties in rare decays, •optimize experimental binned observables for new physics sensitivity....",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 274,
+          "section_guess": null,
+          "context": "...Head of the Department of Electronic Devices and Systems at the Faculty of Electronics of the National Technical University of Ukraine in Kyiv. In addition to electronics and electrical engineering, she is an expert in AI and machine learning, which allowed me to broaden and improve my own knowledge in these areas. Despite the fact that our research fields are very different, we found many common topics to talk about. I am particularly i...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "ChatGPT",
+          "keyword_category": "ai_ml",
+          "page": 277,
+          "section_guess": "I Meeting Robert Oppenheimer",
+          "context": "...However, I came across one story that may be of interest to a broader audience, and I present it here. It was written in 1991. The story was originally written in Polish and has been translated by me into English using ChatGPT. What follows are my father’s words, not mine. From 1959 to 1961 I was Head of the Physics Section at the International Atomic Energy Agency in Vienna. During that time Professor Robert Marshak was organizing a major in...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Google",
+          "keyword_category": "ai_ml",
+          "page": 280,
+          "section_guess": null,
+          "context": "...nzania). 5. Elbrus (5642 m) (Kaukasus, Russia). 6. Mount Vinson (4892 m) (Sentinel Range, Antarctis). 7. Puncak Jaya (4884 m) (Sudirman Mountains, Oceania/Australia). The description of all these summits can be found in Google so that I will not describe them. Instead I will decribe two events which one cannot find in Google, at least until now. As described at various places in this autobiography I met over the years several famous physicist...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 283.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Google is ambiguous outside explicit AI context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Reinforcement Learning",
+          "keyword_category": "ai_ml",
+          "page": 323,
+          "section_guess": null,
+          "context": "...7, 2006. [577] M. Artuso, G. Borissov, and A. Lenz,CP violation in theB 0 s system,Rev. Mod. Phys.88(2016), no. 4 045002, [arXiv:1511.09466]. [Addendum: Rev.Mod.Phys. 91, 049901 (2019)]. [578] A. Giarnetti and D. Meloni,Reinforcement Learning techniques for the flavor problem in particle physics,arXiv:2510.25495. 322",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 283.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "needs_review",
+      "signal_category": "needs_review",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.04312v2",
+      "title": "Neutrino decays as a natural explanation of the neutrino mass tension",
+      "authors": [
+        "Guillermo Franco Abellán"
+      ],
+      "submitted": "2026-01-07",
+      "updated": "2026-06-14",
+      "url": "http://arxiv.org/abs/2601.04312v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.04312v2",
+      "matched_keywords": [
+        "Neural Network"
+      ],
+      "matches": [
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 3,
+          "section_guess": "III. METHODS",
+          "context": "...nsequence, solving the linearised Einstein-Boltzmann system can take up to tens of CPU core-hours for certain decay configurations, rendering MCMC analyses compu- tationally prohibitive. To overcome this, we make use of neural network emulators built withCONNECT[65, 66], to emulate the output of our modifiedCLASSversion for both decay scenarios A and B (further details given in App. B). Our baseline dataset combines the BAO distance mea- surements fr...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 7,
+          "section_guess": "Appendix B:",
+          "context": "...r results therefore indicate that an increased average neutrino momentum does not always imply a relaxation of cosmological neu- trino mass bounds, with neutrino decays providing an important counterexample. Appendix B: Neural network emulators We useCONNECT[65] to emulate the output of our augmentedCLASSversion. By employing the hyper- ellipsoidal sampling scheme implemented inCONNECT, which concentrates training data in regions of higher likelihood...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 7,
+          "section_guess": "Appendix B: Neural network emulators",
+          "context": "...ch concentrates training data in regions of higher likelihood [66], we are able to obtain accurate emu- lators with significantly fewer data points than tradi- tional Latin hypercube approaches. 7 The input layer of the neural network emulators is the parameter set{ω b, ωcdm, H0, ns,ln(10 10As), τreio, mν,log 10(τν/tU)}, withm ν =m νH for scenario A andm ν =m νL for sce- narios B1/B2. The output layer comprises all relevant cosmological observables:...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.05240v1",
+      "title": "Robust Reasoning as a Symmetry-Protected Topological Phase",
+      "authors": [
+        "Ilmo Sung"
+      ],
+      "submitted": "2026-01-08",
+      "updated": "2026-01-08",
+      "url": "http://arxiv.org/abs/2601.05240v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.05240v1",
+      "matched_keywords": [
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Language Model",
+        "Large Language Model",
+        "LLM",
+        "LLMs",
+        "Machine Learning",
+        "Neural Network",
+        "Reinforcement Learning",
+        "RLHF",
+        "Transformer"
+      ],
+      "matches": [
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Introduction",
+          "context": "...reasoning, linking causal stability to the topology of the semantic manifold. Introduction The derivation of macroscopic reasoning from microscopic statistical correlations remains the funda- mental challenge of modern Artificial Intelligence. While Transformer-based architectures [1] excel at pattern matching, they suffer from a fundamental fragility: the inability to distinguish between ∗The opinions expressed in this article are the author’s own and do no...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "Introduction",
+          "context": "...ility to the topology of the semantic manifold. Introduction The derivation of macroscopic reasoning from microscopic statistical correlations remains the funda- mental challenge of modern Artificial Intelligence. While Transformer-based architectures [1] excel at pattern matching, they suffer from a fundamental fragility: the inability to distinguish between ∗The opinions expressed in this article are the author’s own and do not reflect the view...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Reinforcement Learning",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...drift suggests that the “ground state” of truth is not energetically separated from the excited states of error. The system lacks a spectral gap. Current approaches to this problem rely on the Scaling Hypothesis [5] or reinforcement learning from human feedback (RLHF) [6]. However, these methods optimize the energy landscape without altering the underlying symmetry of the state space. We argue that standard neural networks operate in a Metric Phase, analogo...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Large Language Model",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...s of the embedding space imply that the loss landscape possesses flat directions. By analogy to Goldstone’s theorem, these flat directions allow the system to drift along “gapless modes” with near-zero energy cost. In a large language model (LLM), these gapless modes correspond to hallucinations—a form of semantic drift where the system generates perturbations that are syntactically valid but semantically untethered. To resolve this fragility, we propose t...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...ce imply that the loss landscape possesses flat directions. By analogy to Goldstone’s theorem, these flat directions allow the system to drift along “gapless modes” with near-zero energy cost. In a large language model (LLM), these gapless modes correspond to hallucinations—a form of semantic drift where the system generates perturbations that are syntactically valid but semantically untethered. To resolve this fragility, we propose that r...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLM appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Language Model",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...he embedding space imply that the loss landscape possesses flat directions. By analogy to Goldstone’s theorem, these flat directions allow the system to drift along “gapless modes” with near-zero energy cost. In a large language model (LLM), these gapless modes correspond to hallucinations—a form of semantic drift where the system generates perturbations that are syntactically valid but semantically untethered. To resolve this fragility, we propose t...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "RLHF",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...ruth is not energetically separated from the excited states of error. The system lacks a spectral gap. Current approaches to this problem rely on the Scaling Hypothesis [5] or reinforcement learning from human feedback (RLHF) [6]. However, these methods optimize the energy landscape without altering the underlying symmetry of the state space. We argue that standard neural networks operate in a Metric Phase, analogous to a spin glass [7–9]....",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 3,
+          "section_guess": null,
+          "context": "...ate the physics of rea- soning: the symmetric groupS 3 (the mathematical atom of non-Abelian logic) and high-complexity variable binding onS 10 (a proxy for the symbolic state-tracking required for coherent reasoning in LLMs) [19, 20]. We argue that the failure modes observed in these minimal systems represent the lower bound of fragility for large-scale models. If an architecture cannot maintain topological protection in the simplest non-c...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "false_positive",
+            "reason": "LLMs lacks language-model context in this snippet."
+          },
+          "false_positive": true
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 4,
+          "section_guess": null,
+          "context": "...sequence lengthLincreases, the metric distinctiveness of positions degrades or shifts out-of-distribution (OOD), leading to the significant performance degradation of metric-based generalization, as exem- plified by the Transformer baseline in Fig. 2. In contrast, the topological approach encodes order via non-commutative algebra (U t . . . U1), ensuring that the causal history is preserved as a topological invariant rather than a metric magnitude...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 4,
+          "section_guess": null,
+          "context": "...1]. We identify this topological framework with an effective topological quantum field theory (TQFT). We emphasize that this is an effective description of the macroscopic information dynamics [22], not a claim that the neural network operates on quantum mechanical principles. Just as the statistical mechanics of traffic flow can be described by fluid dynamics without cars being liquid molecules, the logical inference in deep networks is governed by...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": null,
+          "context": "...eneralization. The model successfully extrapolates to sequence lengths 100×beyond its training window (trained onL≤50, extrapolated toL= 5000) and maintains zero drift in a state space of 3.6×10 6 sectors, a feat that a Transformer with 65×more parameters fails to achieve. This suggests that the path to robust general intelligence lies not in larger models, but in architectures that enforce topological gauge constraints. Results Theoretical Framew...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 7,
+          "section_guess": null,
+          "context": "...the symmetric groupS 3 (the smallest non-Abelian group), representing a sequence of logical operations where order is critical (A·B̸=B·A). We compared three architectures: 1.Metric Phase (Baseline):A standard recurrent neural network (RNN) operating in a continuous vector space (N= 128). 2.Transformer (Standard):A standard Transformer encoder with self-attention and layer normalization (N= 128), representing the current state-of-the-art. 7",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 10,
+          "section_guess": null,
+          "context": "coherent reasoning in LLMs. Since logical inference relies fundamentally on maintaining consistent associations between symbols and values over time, this task serves as the fundamental stress-test for the structural integrity of reasoning. The n...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "false_positive",
+            "reason": "LLMs lacks language-model context in this snippet."
+          },
+          "false_positive": true
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 12,
+          "section_guess": null,
+          "context": "...g law:T c(N)∝α·lnN+β. This lnNscaling is analogous to the topological entanglement entropyS top ∼lnD[38,39], whereDis the total quantum dimension of the anyonic model. This result suggests that as large language models (LLMs) scale up, they naturally access a regime where topological protection becomes macroscopically significant (higher noise tolerance), provided the architecture respects gauge symmetry. Infinite Logical Memory Horizon and...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 15,
+          "section_guess": null,
+          "context": "...path to general intelligence may lie in symmetry-first architectures [11] that prioritize the topology of the manifold over the volume of the weights. The Origin of Topological Protection.A fundamental question is why a neural network would generate a topological term at all. As detailed in the Methods, our derivation identifies causality as the symmetry-breaking mechanism. The inference process flows strictly fromt→t+ 1, breaking Time-Reversal (T) s...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 16,
+          "section_guess": null,
+          "context": "...se into a phase where they manipulate topological invariants—effectively realizing discrete logical inference while retaining the learnability of deep networks. This points toward a future class of large language model (LLM) architectures, where a topological backbone handles long-horizon causal reasoning, while standard metric layers manage the rich, localized semantics of natural language. Importantly, while the Holonomic Network is line...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLM appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 17,
+          "section_guess": null,
+          "context": "...utilizedSO(N) to model the permuta- tion symmetries of logic, the architecture generalizes to any Lie groupGappropriate for the data manifold. Among many potential applications, we highlight the following. In Scientific Machine Learning, a pervasive failure mode is the violation of conservation laws (such as energy or momentum) during long-horizon simulations of chaotic systems, such as climate dynamics or plasma fusion. By identifying the relevant phy...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 17,
+          "section_guess": null,
+          "context": "...a Holonomic Network can be constrained to strictly preserve these invariants. This yields a neural integrator that is physically consistent by construction, preventing the non-physical energy drift that plagues standard deep learning surrogates. In Computational Biology, a central challenge is modeling long-range epistatic interactions in whole-genome sequences, which far exceed the context windows of Transformers. Because the Holonomic Network comp...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 27,
+          "section_guess": null,
+          "context": "[11] Bronstein, M. M., Bruna, J., Cohen, T. & Veliˇ ckovi´ c, P. Geometric deep learning: Grids, groups, graphs, geodesics, and gauges.Preprint at https://arxiv.org/abs/2104.13478(2021). [12] Nambu, Y. Quasi-particles and gauge invariance in the theory of superconductivity.Phys. Rev. 117, 648 (1960). [13] R...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 27,
+          "section_guess": null,
+          "context": "...arXiv:2012.05208(2020). [21] Power, A. et al. Grokking: Generalization beyond overfitting on small algorithmic datasets. arXiv preprint arXiv:2201.02177(2022). [22] Roberts, D. A., Yaida, S. & Hanin, B.The Principles of Deep Learning Theory(Cambridge University Press, 2022). [23] Witten, E. Quantum field theory and the Jones polynomial.Commun. Math. Phys.121, 351 (1989). [24] Chern, S.-S. & Simons, J. Characteristic forms and geometric invariants.An...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 26.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [
+        "LLMs"
+      ],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.06249v1",
+      "title": "String Theory from Infinite Width Neural Networks",
+      "authors": [
+        "Samuel Frank",
+        "James Halverson"
+      ],
+      "submitted": "2026-01-09",
+      "updated": "2026-01-09",
+      "url": "http://arxiv.org/abs/2601.06249v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.06249v1",
+      "matched_keywords": [
+        "AI",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Machine Learning",
+        "Neural Network"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "String Theory from Infinite Width Neural Networks Samuel Frank 1 and James Halverson 1, 2 1Department of Physics, Northeastern University, Boston, MA 02115 USA 2The NSF AI Institute for Artificial Intelligence and Fundamental Interactions We realize bosonic string theory with ensembles of infinite width neural networks. The string tension is tuned by the variance of the output weights. Th...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "String Theory from Infinite Width Neural Networks Samuel Frank 1 and James Halverson 1, 2 1Department of Physics, Northeastern University, Boston, MA 02115 USA 2The NSF AI Institute for Artificial Intelligence and Fundamental Interactions We realize bosonic string theory with ensembles of infinite width neural networks. The string tension is tuned by the variance of the output weights. The construction provides a new computat...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "INTRODUCTION",
+          "context": "...on is tuned by the variance of the output weights. The construction provides a new computation of the foundational Virasoro-Shapiro and Veneziano amplitudes as neural network correlators. INTRODUCTION Recent advances in machine learning (ML) theory have motivated an approach to field theory that relies crucially on the defining data of neural networks. In this Letter we extend the correspondence to quan- tum gravity by realizing the bosonic string with...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...nsembles of infinite width neural networks. The string tension is tuned by the variance of the output weights. The construction provides a new computation of the foundational Virasoro-Shapiro and Veneziano amplitudes as neural network correlators. INTRODUCTION Recent advances in machine learning (ML) theory have motivated an approach to field theory that relies crucially on the defining data of neural networks. In this Letter we extend the correspond...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "INTRODUCTION",
+          "context": "...ation of the Veneziano and Virasoro-Shapiro am- plitudes in network parameter space, recovering essential results from string theory that exhibit crossing symme- try, Regge behavior, and softness in the ultraviolet. The neural network field theory (NN-FT) approach to field theory [1] builds on an essential ML result [2] that many deep neural networks (NN) admit large-Nlimits in which they are draws from Gaussian processes, enabling a theoretical trea...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Neural Network",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "INTRODUCTION",
+          "context": "...] builds on an essential ML result [2] that many deep neural networks (NN) admit large-Nlimits in which they are draws from Gaussian processes, enabling a theoretical treatment in terms of free field theory. This is the neural network Gaussian process (NNGP) corre- spondence. The functional form of the network is known as the architecture, andNis a measure of its size. For instance,Nis the width of a feedforward network, the number of channels in a c...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 4,
+          "section_guess": null,
+          "context": "...ecially Brandon Robinson for discus- sions and comments. J.H. and S.F. are supported by NSF grant PHY-2209903. J.H. is also supported by the National Science Foundation under Cooperative Agree- ment PHY-2019786 (the NSF AI Institute for Artificial Intelligence and Fundamental Interactions). This work was supported in part by grant NSF PHY-2309135 to the Kavli Institute for Theoretical Physics (KITP).",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 8,
+          "section_guess": null,
+          "context": "...y, and Z. Ringel, Predicting the outputs of finite deep neural networks trained with noisy gradients, Phys. Rev. E104, 064301 (2021). [15] J. Halverson, A. Maiti, and K. Stoner, Neural networks and quantum field theory, Machine Learning: Science and Tech- nology2, 035002 (2021). [16] D. A. Roberts, S. Yaida, and B. Hanin,The principles of deep learning theory, Vol. 46 (Cambridge University Press Cambridge, MA, USA, 2022). [17] A. Maiti, K. Stoner, and...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Deep Learning",
+          "keyword_category": "ai_ml",
+          "page": 8,
+          "section_guess": null,
+          "context": "...4301 (2021). [15] J. Halverson, A. Maiti, and K. Stoner, Neural networks and quantum field theory, Machine Learning: Science and Tech- nology2, 035002 (2021). [16] D. A. Roberts, S. Yaida, and B. Hanin,The principles of deep learning theory, Vol. 46 (Cambridge University Press Cambridge, MA, USA, 2022). [17] A. Maiti, K. Stoner, and J. Halverson, Symmetry-via-duality: Invariant neural network densities from parameter-space correlators, (2021), arXiv...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.06788v1",
+      "title": "Artificial Entanglement in the Fine-Tuning of Large Language Models",
+      "authors": [
+        "Min Chen",
+        "Zihan Wang",
+        "Canyu Chen",
+        "Zeguan Wu",
+        "Manling Li",
+        "Junyu Liu"
+      ],
+      "submitted": "2026-01-11",
+      "updated": "2026-01-11",
+      "url": "http://arxiv.org/abs/2601.06788v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.06788v1",
+      "matched_keywords": [
+        "Language Model",
+        "LLMs",
+        "Machine Learning",
+        "OpenAI",
+        "Transformer"
+      ],
+      "matches": [
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...u 1 1Department of Computer Science, University of Pittsburgh, Pittsburgh, PA 15260, USA 2Department of Computer Science, Northwestern University, Evanston, IL 60208, USA (Dated: January 13, 2026) Large language models (LLMs) can be adapted to new tasks using parameter-efficient fine-tuning (PEFT) methods that modify only a small number of trainable parameters, often through low-rank updates. In this work, we adopt a quantum-information-ins...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...entanglement-based characterizations of parameter structure. Thereby, we term and measure “Artificial Entanglement”, defined as the entanglement entropy of the parameters in artificial neural networks (in particular the LLMs). We first study the representative low-rank adaptation (LoRA) PEFT method, alongside full fine-tuning (FFT), using LLaMA models at the 1B and 8B scales trained on the Tulu3 and OpenThoughts3 datasets, and uncover: (i)...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "I. INTRODUCTION",
+          "context": "...rther provide theoretical support based on random matrix theory, and extend our analysis to an MPS Adaptation PEFT method, which exhibits qualitatively similar behaviors. I. INTRODUCTION Recently, large language models (LLMs) have demon- strated desirable abilities by scaling model size and pretrain- ing on large corpora of data [1–11]. Post-training, usually via fine-tuning, is adopted to adapt pretrained LLMs for down- stream tasks. Howev...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 12,
+          "section_guess": null,
+          "context": "...olin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu, “Exploring the limits of transfer learning with a unified text-to-text transformer,” Journal of machine learning research 21, 1–67 (2020). [6] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polo- sukhin, “Attention is all you need,” Advances in neural infor- mation...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 12,
+          "section_guess": null,
+          "context": "...Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al., “Palm: Scaling language modeling with pathways,” Jour- nal of Machine Learning Research 24, 1–113 (2023). [11] Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad, Ilge Akkaya, Florencia Leoni Aleman, Diogo Almeida, Janko Altenschmidt, Sam Altman, Shyamal Anadkat, et al., “Gpt-4 technical repo...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "OpenAI",
+          "keyword_category": "ai_ml",
+          "page": 12,
+          "section_guess": null,
+          "context": "...language understanding by generative pre-training,” inOpenAI blog (2018). [2] Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever, “Language models are unsuper- vised multitask learners,” OpenAI blog1, 9 (2019). [3] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Sub- biah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell,et al., “Language models are few-shot learn...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 12,
+          "section_guess": null,
+          "context": "...019) pp. 4171–4186. [5] Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu, “Exploring the limits of transfer learning with a unified text-to-text transformer,” Journal of machine learning research 21, 1–67 (2020). [6] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polo- sukhin, “Attention is all you need,” Adv...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 13,
+          "section_guess": null,
+          "context": "...aptation,” in Interna- tional Conference on Learning Representations (ICLR) (2024). [17] Soufiane Hayou, Nikhil Ghosh, and Bin Yu, “Lora+: Efficient low rank adaptation of large models,” in International Confer- ence on Machine Learning (ICML) (PMLR, 2024) pp. 17783– 17806. [18] Mojtaba Valipour, Mehdi Rezagholizadeh, Ivan Kobyzev, and Ali Ghodsi, “Dylora: Parameter-efficient tuning of pre-trained models using dynamic search-free low-rank adaptation,”...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Language Model",
+          "keyword_category": "ai_ml",
+          "page": 13,
+          "section_guess": null,
+          "context": "...–2407 (2024). [50] Nathan Lambert, Jacob Morrison, Valentina Pyatkin, Shengyi Huang, Hamish Ivison, Faeze Brahman, Lester James V Mi- randa, Alisa Liu, Nouha Dziri, Shane Lyu, et al. , “Tulu 3: Pushing frontiers in open language model post-training,” arXiv preprint arXiv:2411.15124 (2024). [51] Etash Guha, Ryan Marten, Sedrick Keh, Negin Raoof, Geor- gios Smyrnis, Hritik Bansal, Marianna Nezhurina, Jean Mercat, Trung Vu, Zayne Sprague, et al., “Opent...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Transformer",
+          "keyword_category": "ai_ml",
+          "page": 14,
+          "section_guess": null,
+          "context": "...ng, Sam Havens, Vitaliy Chiley, Jonathan Frankle, et al. , “Lora learns less and forgets less,” arXiv preprint arXiv:2405.09673 (2024). [59] Jianlin Su, Yu Lu, Shengfeng Pan, Bo Wen, and Yunfeng Liu, “Roformer: Enhanced transformer with rotary position embed- ding,” Neurocomputing568, 127063 (2024). [60] Afia Anjum, Maksim E Eren, Ismael Boureima, Boian Alexan- drov, and Manish Bhattarai, “Tensor train low-rank approxima- tion (tt-lora): Democrati...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07032v1",
+      "title": "Classical Unattainability of Extremality in non-BPS D-brane Systems",
+      "authors": [
+        "Pranav Kumar",
+        "Swapnamay Mondal"
+      ],
+      "submitted": "2026-01-11",
+      "updated": "2026-01-11",
+      "url": "http://arxiv.org/abs/2601.07032v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.07032v1",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 15,
+          "section_guess": null,
+          "context": "...so, S. Mondal and A. Sen,Do All BPS Black Hole Microstates Carry Zero Angular Momentum?, JHEP04(2016) 082 , [1511.06978]. [51] M. Abadi, A. Agarwal, P. Barham, E. Brevdo, Z. Chen, C. Citro et al.,TensorFlow: Large-scale machine learning on heterogeneous systems, 2015. [52] M. Goldstein,Viscous Liquids and the Glass Transition: A Potential Energy Barrier Picture, jcp51(nov, 1969) 3728–3739 . [53] F. H. Stillinger and T. A. Weber,Hidden structure in liqu...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 13.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "reference_only",
+      "signal_category": "reference_only",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": true
+    },
+    {
+      "arxiv_id": "2601.07879v2",
+      "title": "Ghost-free non-local $F(R)$ Gravity Compatible with ACT",
+      "authors": [
+        "Shin'ichi Nojiri",
+        "S. D. Odintsov",
+        "V. K. Oikonomou"
+      ],
+      "submitted": "2026-01-11",
+      "updated": "2026-02-22",
+      "url": "http://arxiv.org/abs/2601.07879v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.07879v2",
+      "matched_keywords": [
+        "AI"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": null,
+          "context": "...n the literature aiming to provide models of gravity that are compatible with the ACT data [107–151] although one must be cautious with using the ACT data due to calibration potential issues [119]. Also in Ref. [152] an AI program has been developed to pin-point ACT-compatible inflationary scenarios. In this work, we aim to confront the ghost-free non-local theories ofF(R) gravity with the ACT data and the updated Planck/BICEP constraints...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07437v1",
+      "title": "Quantum model for black holes and clocks",
+      "authors": [
+        "Alessandro Coppo",
+        "Nicola Pranzini",
+        "Paola Verrucchi"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-01-12",
+      "url": "http://arxiv.org/abs/2601.07437v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.07437v1",
+      "matched_keywords": [
+        "Artificial Intelligence"
+      ],
+      "matches": [
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 7,
+          "section_guess": null,
+          "context": "...ler and ˇC. Brukner. Classical world arising out of quantum physics under the restriction of coarse-grained measurements.Phys. Rev. Lett., 99:180403, 2007. [15] Z. Zhang and Y.-Z. You. Observing Schr¨ odinger’s cat with artificial intelligence: emergent classicality from information bottleneck.Mach. Learn.: Sci. Technol., 5:015051, 2024. [16] E. Doucet and S. Deffner. Compatibility of quantum measurements and the emergence of classical objectivity. Phys. Rev....",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07598v1",
+      "title": "IIB an equivariantly localized puncture",
+      "authors": [
+        "Christopher Couzens",
+        "Alice Lüscher",
+        "James Sparks"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-01-12",
+      "url": "http://arxiv.org/abs/2601.07598v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.07598v1",
+      "matched_keywords": [
+        "LLM"
+      ],
+      "matches": [
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 49,
+          "section_guess": null,
+          "context": "...[63] Y. Wang and D. Xie,Codimension-two defects and Argyres-Douglas theories from outer-automorphism twist in 6d(2,0)theories,Phys. Rev. D100(2019) 025001, [1805.08839]. [64] P. Bomans, C. Couzens and A. Kmec,Localizing LLM, to appear. [65] S. Gukov and E. Witten,Gauge Theory, Ramification, And The Geometric Langlands Program, hep-th/0612073. [66] P. Bomans and L. Tranchedone,Holographic generalised Gukov-Witten defects,JHEP03 (2025) 118,...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 46.",
+          "filter": {
+            "status": "false_positive",
+            "reason": "LLM refers to Lin-Lunin-Maldacena / microstate-geometry usage, not large language models."
+          },
+          "false_positive": true
+        }
+      ],
+      "deleted": true,
+      "review_status": "delete_candidate",
+      "signal_category": "delete_candidate",
+      "false_positive_keywords": [
+        "LLM"
+      ],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07836v1",
+      "title": "Axion misalignment as a synchronization phenomenon",
+      "authors": [
+        "Veronica Sanz"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-01-12",
+      "url": "http://arxiv.org/abs/2601.07836v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.07836v1",
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "matches": [
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "...se is selected prior to the onset of axion oscillations, providing a dynamical ba- sis for the standard misalignment picture. This perspective offers a new way of organizing axion initial-condition sensitivity, reframes anthropic small-angle arguments in terms of phase-ordering efficiency, and suggests a broader connection between fine-tuning and emergent collective dynamics in the early Universe. INTRODUCTION The axion remains one of the most c...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Anthropic may mean the principle rather than the company."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "INTRODUCTION",
+          "context": "...e present-day abundance scales as Ω a ∝f p a θ2 i , up to known corrections [7, 8]. For large axion decay constantsf a, reproducing the observed dark matter density requiresθ i ≪1, a fact of- ten interpreted in terms of anthropic selection [7]. This reasoning treats the initial misalignment angle as a fun- damental environmental parameter, implicitly assuming that a unique, homogeneous axion phase exists prior to the onset of oscillations. Howev...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Anthropic may mean the principle rather than the company."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Anthropic",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": null,
+          "context": "...nment angle with Ψ(T osc) follows naturally. This emphasizes that bothwhena misalignment angle exists andwhichvalue it takes are determined by the preceding dynamics. This perspective also offers a new interpretation of anthropic arguments based on small initial angles. In the present language, small effective misalignment corre- sponds to inefficient phase ordering rather than to finely tuned initial conditions. The apparent need for anthropic...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "needs_review",
+            "reason": "Anthropic may mean the principle rather than the company."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "needs_review",
+      "signal_category": "needs_review",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07915v1",
+      "title": "Subregion algebras in classical and quantum gravity",
+      "authors": [
+        "Venkatesa Chandrasekaran",
+        "Éanna É. Flanagan"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-01-12",
+      "url": "http://arxiv.org/abs/2601.07915v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.07915v1",
+      "matched_keywords": [
+        "GPT"
+      ],
+      "matches": [
+        {
+          "keyword": "GPT",
+          "keyword_category": "ai_ml",
+          "page": 87,
+          "section_guess": "Acknowledgements",
+          "context": "...l discussions and/or comments on the manuscript we thank Laurent Freidel, Marc Klinger, Gautam Satischandran, and Pranav Pulakkat. EF was supported in part by NSF grant PHY-2409350 and by a Simons foundation fellowship. GPT-5 was used as an aid for the calculations in this paper and for its writing. 56One might naively find this result in conflict with the conventional wisdom that non-perturbative in 1/GN effects are needed in order to res...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 105.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "GPT appears in language-model context."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07927v3",
+      "title": "Note on Pure D-brane (non-)BPS Black Hole Microstate Counting in Type IIA Superstring Theory",
+      "authors": [
+        "Abhishek Chowdhury",
+        "Sourav Maji"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-02-13",
+      "url": "http://arxiv.org/abs/2601.07927v3",
+      "pdf_url": "https://arxiv.org/pdf/2601.07927v3",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 45,
+          "section_guess": null,
+          "context": "...se techniques are universal and have broad applicability across several analytical disciplines in science and engineering [98–101]. One particularly timely direction involves potential applications to loss landscapes in machine learning, which display structural similarities to the complicated potentials with flat directions discussed here [102]. Acknowledgments We thank Ashoke Sen and Dileep Jatkar for useful discussions regarding some of the open pro...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 67.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 68,
+          "section_guess": null,
+          "context": ".... Chowdhury, R.S. Garavuso, S. Mondal and A. Sen,Do All BPS Black Hole Microstates Carry Zero Angular Momentum?,JHEP04(2016) 082 [1511.06978]. [10] P. Kumar, T. Mandal and S. Mondal,Black Holes and the loss landscape in machine learning, JHEP10(2023) 107 [2306.14817]. [11] J.R. David, D.P. Jatkar and A. Sen,Product representation of Dyon partition function in CHL models,JHEP06(2006) 064 [hep-th/0602254]. [12] J.R. David, D.P. Jatkar and A. Sen,Dyon Spe...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 67.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.07960v2",
+      "title": "Maximal trombone supergravity from wrapped M5-branes",
+      "authors": [
+        "Martin Pico",
+        "Oscar Varela"
+      ],
+      "submitted": "2026-01-12",
+      "updated": "2026-05-05",
+      "url": "http://arxiv.org/abs/2601.07960v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.07960v2",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 32,
+          "section_guess": null,
+          "context": "...Gang, N. Kim, and S. Lee,Holography of wrapped M5-branes and Chern–Simons theory,Phys. Lett. B733(2014) 316–319, [arXiv:1401.3595]. [39] I. M. Comsa, M. Firsching, and T. Fischbacher,SO(8) Supergravity and the Magic of Machine Learning,JHEP08(2019) 057, [arXiv:1906.00207]. [40] N. Bobev, T. Fischbacher, F. F. Gautason, and K. Pilch,New AdS 4 Vacua in Dyonic ISO(7) Gauged Supergravity,JHEP02(2020) 215, [arXiv:2011.08542]. [41] D. Berman, T. Fischbacher...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 30.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "reference_only",
+      "signal_category": "reference_only",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": true
+    },
+    {
+      "arxiv_id": "2601.08821v1",
+      "title": "Differential observables for the Higgs-strahlung process to all orders in EFT",
+      "authors": [
+        "Sourav Bera",
+        "Debsubhra Chakraborty",
+        "Susobhan Chattopadhyay",
+        "Rick S. Gupta"
+      ],
+      "submitted": "2026-01-13",
+      "updated": "2026-01-13",
+      "url": "http://arxiv.org/abs/2601.08821v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.08821v1",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 26,
+          "section_guess": null,
+          "context": "...gular moments (see also Ref. [63] where this method was used to probe SMEFT effects in the golden channel,h→ZZ ⋆ →4l). The CMS experiment has now adopted an approach [40] where the full event information is retained and machine learning techniques are used to efficiently probe the different terms in the angular distribution shown in eq. (5.4). Both Ref. [55] and [40] were restricted to the terms in eq. (5.4) that arise at the dimension-6 level in the S...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 42.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 29,
+          "section_guess": null,
+          "context": "...veloped in this work allow us to write the differential distributions of collider processes to any desired EFT order. This knowledge is essential for many different multivariate techniques such as the method of moments, machine learning techniques, the matrix element method etc. We thus believe our methods will be indispensable for any experimental study that aims to probe higher order EFT effects. – 28 –",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 42.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.09558v2",
+      "title": "Quantum properties of heavy-fermion pairs at a lepton collider with polarised beams",
+      "authors": [
+        "Mohammad Mahdi Altakach",
+        "Priyanka Lamba",
+        "Fabio Maltoni",
+        "Kazuki Sakurai"
+      ],
+      "submitted": "2026-01-14",
+      "updated": "2026-01-27",
+      "url": "http://arxiv.org/abs/2601.09558v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.09558v2",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 35,
+          "section_guess": null,
+          "context": "[38] Y. Zhang, B.-H. Zhou, Q.-B. Liu, S. Li, S.-C. Hsu, T. Han et al.,Entanglement and Bell Nonlocality inτ +τ − at the LHC using Machine Learning for Neutrino Reconstruction,2504.01496. [39] T. Han, M. Low and Y. Su,Entanglement and Bell Nonlocality inτ +τ − at the BEPC,2501.04801. [40] K. Rao, S. D. Rindani and P. Sarmah,Probing anomalous gauge-Higgs couplings u...",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 33.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "reference_only",
+      "signal_category": "reference_only",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": true
+    },
+    {
+      "arxiv_id": "2601.09803v2",
+      "title": "Dark energy driven by an oscillating generalised axion-like quintessence field",
+      "authors": [
+        "Mariam Bouhmadi-López",
+        "Carlos G. Boiza"
+      ],
+      "submitted": "2026-01-14",
+      "updated": "2026-03-26",
+      "url": "http://arxiv.org/abs/2601.09803v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.09803v2",
+      "matched_keywords": [
+        "Machine Learning"
+      ],
+      "matches": [
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 15,
+          "section_guess": null,
+          "context": "...dark energy, Mon. Not. Roy. Astron. Soc. 409, 737 (2010) , arXiv:1006.3517 [astro-ph.CO] . [62] F. A vila, A. Bernui, A. Bonilla, and R. C. Nunes, Infer- ring S8(z) and γ(z) with cosmic growth rate measure- ments using machine learning, Eur. Phys. J. C 82, 594 (2022), arXiv:2201.07829 [astro-ph.CO] .",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.14288v2",
+      "title": "DeepInflation: an AI agent for research and model discovery of inflation",
+      "authors": [
+        "Ze-Yu Peng",
+        "Hao-Shi Yuan",
+        "Qi Lai",
+        "Jun-Qian Jiang",
+        "Gen Ye",
+        "Jun Zhang",
+        "Yun-Song Piao"
+      ],
+      "submitted": "2026-01-14",
+      "updated": "2026-06-17",
+      "url": "http://arxiv.org/abs/2601.14288v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.14288v2",
+      "matched_keywords": [
+        "AI",
+        "AI agent",
+        "GPT",
+        "LLM",
+        "LLMs",
+        "Machine Learning",
+        "OpenAI"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "Research in Astronomy and Astrophysicsmanuscript no. (LATEX: main˙raa-2.tex; printed on June 18, 2026; 0:44) DeepInflation: an AI agent for research and model discovery of inflation Ze-Yu Peng1,2,3, Hao-Shi Yuan1,4,5, Qi Lai1,4,5, Qing-Yu Lan1, Zhan-He Wang1, Jun-Qian Jiang1, Gen Ye6,1, Jun Zhang2,3 and Yun-Song Piao1,2,4,5 1 School of Physical Sc...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "4 School of Fundamental Physics and Mathematical Sciences, Hangzhou Institute for Advanced Study,",
+          "context": "...hinese Academy of Sciences, P.O. Box 2735, Beijing 100190, China 6 D´epartement de Physique Th´eorique, Universit´e de Gen`eve, 24 quai Ernest-Ansermet, CH-1211 Gen`eve 4, Switzerland AbstractWe presentDeepInflation, an AI agent designed for research and model discovery in inflationary cosmology. Built upon a multi-agent architecture,DeepInflationintegrates Large Language Models (LLMs) with a symbolic regression (SR) engine and a retrieva...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "4 School of Fundamental Physics and Mathematical Sciences, Hangzhou Institute for Advanced Study,",
+          "context": "...n`eve 4, Switzerland AbstractWe presentDeepInflation, an AI agent designed for research and model discovery in inflationary cosmology. Built upon a multi-agent architecture,DeepInflationintegrates Large Language Models (LLMs) with a symbolic regression (SR) engine and a retrieval- augmented generation (RAG) knowledge base. This framework enables the agent to au- tomatically explore and verify the vast landscape of inflationary potentials wh...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI agent",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": null,
+          "context": "Research in Astronomy and Astrophysicsmanuscript no. (LATEX: main˙raa-2.tex; printed on June 18, 2026; 0:44) DeepInflation: an AI agent for research and model discovery of inflation Ze-Yu Peng1,2,3, Hao-Shi Yuan1,4,5, Qi Lai1,4,5, Qing-Yu Lan1, Zhan-He Wang1, Jun-Qian Jiang1, Gen Ye6,1, Jun Zhang2,3 and Yun-Song Piao1,2,4,5 1 School of Physical Sciences...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI agent",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "4 School of Fundamental Physics and Mathematical Sciences, Hangzhou Institute for Advanced Study,",
+          "context": "...hinese Academy of Sciences, P.O. Box 2735, Beijing 100190, China 6 D´epartement de Physique Th´eorique, Universit´e de Gen`eve, 24 quai Ernest-Ansermet, CH-1211 Gen`eve 4, Switzerland AbstractWe presentDeepInflation, an AI agent designed for research and model discovery in inflationary cosmology. Built upon a multi-agent architecture,DeepInflationintegrates Large Language Models (LLMs) with a symbolic regression (SR) engine and a retrieval- aug...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": "1 INTRODUCTION",
+          "context": "...Furthermore, LLMs lack the capability to perform precise numerical calculations, such as solving differential equations, which are essential for accurate model analysis (Meadows et al. 2024). The emergence of LLM-based AI agents offers a promising solution to these challenges. Unlike passive chatbots, an agent acts as a reasoning engine that can autonomously plan tasks and utilize external tools (Yao et al. 2023). By integrating LLMs wit...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": "1 INTRODUCTION",
+          "context": "...al. 2025). Furthermore, LLMs lack the capability to perform precise numerical calculations, such as solving differential equations, which are essential for accurate model analysis (Meadows et al. 2024). The emergence of LLM-based AI agents offers a promising solution to these challenges. Unlike passive chatbots, an agent acts as a reasoning engine that can autonomously plan tasks and utilize external tools (Yao et al. 2023). By integrating...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLM appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": "1 INTRODUCTION",
+          "context": "...et al. 2025; Peng et al. 2025). Therefore, efficient tools for exploring the vast model space and confronting theoretical predictions with observational data are crucial. The rapid advancement of large language models (LLMs) in recent years opens new avenues for scien- tific research (Zhao et al. 2025; Luo et al. 2025; Tie et al. 2025; Barman et al. 2025). LLMs can effectively process and generate human-like text, making them valuable tool...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLMs",
+          "keyword_category": "ai_ml",
+          "page": 2,
+          "section_guess": "1 INTRODUCTION",
+          "context": "...observational data are crucial. The rapid advancement of large language models (LLMs) in recent years opens new avenues for scien- tific research (Zhao et al. 2025; Luo et al. 2025; Tie et al. 2025; Barman et al. 2025). LLMs can effectively process and generate human-like text, making them valuable tools for literature review, hypothesis gener- ation, and even manuscript drafting. However, standalone LLMs face inherent limitations when appl...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLMs appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 3,
+          "section_guess": "2 ARCHITECTURE",
+          "context": ".... 2.1 Symbolic Regression The primary capability ofDeepInflationis the automated discovery of inflationary potentials that satisfy specific observational constraints. This is achieved through symbolic regression (SR), a machine learning technique that searches for explicit analytical expressions optimizing a given objective. Previous studies have demonstrated the potential of SR in exploring inflationary models (Kamerkar et al. 2023; Sousa et al. 2024)...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "AI agent",
+          "keyword_category": "ai_ml",
+          "page": 3,
+          "section_guess": null,
+          "context": "DeepInflation: an AI agent for research and model discovery of inflation 3 2025) for code assistance, and SimAgents (Zhang et al. 2025b) for extracting simulation parameters from literature. Symbolic regression (SR) (Schmidt & Lipson 2009; Cranme...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "OpenAI",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": "3 EXAMPLES",
+          "context": "...t two representative use cases: (i) discovering inflationary models consistent with the latest CMB observations, and (ii) inquiring about specific inflation- ary models. In our examples, we use the latest LLM model from OpenAI, GPT-5.2, with temperature set to 1.0. The embedding model for RAG istext-embedding-3-smallfrom OpenAI. 3.1 Example: Model Discovery (according to ACT DR6 results) The ACT DR6 data favors a scalar spectral indexns highe...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "OpenAI",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": "3 EXAMPLES",
+          "context": "...rvations, and (ii) inquiring about specific inflation- ary models. In our examples, we use the latest LLM model from OpenAI, GPT-5.2, with temperature set to 1.0. The embedding model for RAG istext-embedding-3-smallfrom OpenAI. 3.1 Example: Model Discovery (according to ACT DR6 results) The ACT DR6 data favors a scalar spectral indexns higher than the Planck 2018 result, which disfavors the Starobinsky model (Louis et al. 2025; Calabrese et a...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": "3 EXAMPLES",
+          "context": "...tion, we present two representative use cases: (i) discovering inflationary models consistent with the latest CMB observations, and (ii) inquiring about specific inflation- ary models. In our examples, we use the latest LLM model from OpenAI, GPT-5.2, with temperature set to 1.0. The embedding model for RAG istext-embedding-3-smallfrom OpenAI. 3.1 Example: Model Discovery (according to ACT DR6 results) The ACT DR6 data favors a scalar spec...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLM appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "GPT",
+          "keyword_category": "ai_ml",
+          "page": 5,
+          "section_guess": "3 EXAMPLES",
+          "context": "...presentative use cases: (i) discovering inflationary models consistent with the latest CMB observations, and (ii) inquiring about specific inflation- ary models. In our examples, we use the latest LLM model from OpenAI, GPT-5.2, with temperature set to 1.0. The embedding model for RAG istext-embedding-3-smallfrom OpenAI. 3.1 Example: Model Discovery (according to ACT DR6 results) The ACT DR6 data favors a scalar spectral indexns higher tha...",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "GPT appears in language-model context."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "Machine Learning",
+          "keyword_category": "ai_ml",
+          "page": 9,
+          "section_guess": "References",
+          "context": "...Calabrese, E., et al. 2025, JCAP, 11, 063 Camphuis, E., et al. 2025, arXiv:2506.20707 Casas, S., Fidler, C., Bolliet, B., Villaescusa-Navarro, F., & Lesgourgues, J. 2025, arXiv:2508.05728 Cranmer, M. 2023, Interpretable Machine Learning for Science with PySR and SymbolicRegression.jl, arXiv:2305.01582 Dioguardi, C., Iovino, A. J., & Racioppi, A. 2025, Phys. Lett. B, 868, 139664 Dvali, G. R., & Tye, S. H. H. 1999, Phys. Lett. B, 450, 72 Ferreira, E. G....",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        },
+        {
+          "keyword": "LLM",
+          "keyword_category": "ai_ml",
+          "page": 10,
+          "section_guess": null,
+          "context": "...1.04306 Martin, J., Ringeval, C., & Vennin, V . 2014, Phys. Dark Univ., 5-6, 75 McDonough, E., & Ferreira, E. G. M. 2025, arXiv:2512.05108 Meadows, J., James, T., & Freitas, A. 2024, Exploring the Limits of Fine-grained LLM-based Physics Inference via Premise Removal Interventions, arXiv:2404.18384 Mesta, S., Ji, W., Bowers, P., et al. 2024, arXiv preprint arXiv:2410.02705 Mishra, S. S., & Sahni, V . 2020, JCAP, 04, 007",
+          "location_type": "references",
+          "location_reason": "Match occurs after references heading on page 9.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "LLM appears in language-model context."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.09989v2",
+      "title": "Holographic entropy inequalities pass the majorization test",
+      "authors": [
+        "Bartlomiej Czech",
+        "Yichen Feng",
+        "Xianlai Wu",
+        "Minjun Xie"
+      ],
+      "submitted": "2026-01-15",
+      "updated": "2026-02-07",
+      "url": "http://arxiv.org/abs/2601.09989v2",
+      "pdf_url": "https://arxiv.org/pdf/2601.09989v2",
+      "matched_keywords": [
+        "AI"
+      ],
+      "matches": [
+        {
+          "keyword": "AI",
+          "keyword_category": "ai_ml",
+          "page": 13,
+          "section_guess": null,
+          "context": "...s. We thank Charlie Cummings, Ricardo Espíndola, Xiaoliang Qi, Sirui Shuai and Dachen Zhang for discussions. BC thanks the organizers of the workshops “Discussions on Quantum Spacetime” held at LMSI (Mumbai, India) and “AI for Physics” held at the Aspen Center for Physics while XLW thanks the organizers of the 20th Asian Winter School on Strings, Particles and Cosmology held at IISER Bhopal (India), where part of this work was completed....",
+          "location_type": "body",
+          "location_reason": "Match occurs before references heading on page 13.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "AI appears near explicit AI/ML language."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    },
+    {
+      "arxiv_id": "2601.10145v1",
+      "title": "Warm Hybrid Axion Inflation in $α$-Attractor Models Constrained by ACT and Future Plan experiments",
+      "authors": [
+        "Waqas Ahmed",
+        "Waqar Ahmad",
+        "Ahsan Illahi",
+        "M. Junaid"
+      ],
+      "submitted": "2026-01-15",
+      "updated": "2026-01-15",
+      "url": "http://arxiv.org/abs/2601.10145v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.10145v1",
+      "matched_keywords": [
+        "Artificial Intelligence"
+      ],
+      "matches": [
+        {
+          "keyword": "Artificial Intelligence",
+          "keyword_category": "ai_ml",
+          "page": 1,
+          "section_guess": "1 Center for Fundamental Physics, School of",
+          "context": "Warm Hybrid Axion Inflation inα-Attractor Models Constrained by ACT and Future Plan experiments. Waqas Ahmed 1∗, Waqar Ahmad 2,4†, Ahsan Illahi 3‡ M. Junaid 4§ 1 Center for Fundamental Physics, School of Artificial Intelligence, Hubei Polytechnic University, Huangshi 435003, China. 2 School of Natural Sciences, Department of Physics and Astronomy, National University of Sciences and Technology, Islamabad, Pakistan. 3 Department of Physics, COM...",
+          "location_type": "body",
+          "location_reason": "No references heading detected before this match.",
+          "filter": {
+            "status": "likely_genuine",
+            "reason": "Keyword is treated as substantive by default."
+          },
+          "false_positive": false
+        }
+      ],
+      "review_status": "likely_genuine",
+      "signal_category": "likely_genuine",
+      "false_positive_keywords": [],
+      "matched_categories": [
+        "ai_ml"
+      ],
+      "reference_only": false
+    }
+  ]
+}
